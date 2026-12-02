@@ -1,0 +1,31 @@
+AI Usage Disclosure Report
+* Student Name: Prince Williams
+* Course: TLIM 3355 – Project Management Principles
+* Project Referenced: Smart Parking Platform (Closing Project Statements)
+* AI Tool Used: Google Gemini
+* Date: December 1, 2026
+1. Purpose of AI Use
+I used AI as an analytical soundboard to evaluate strategic post-project decisions based on my existing closing documentation for the Smart Parking Platform. Specifically, I used it to weigh the trade-offs between aggressively scaling the platform versus maintaining and stabilizing its current architecture, aligning with University of Houston guidelines on using AI to support critical thinking and human judgment. 
+
+
+2. Prompts Used
+To ensure full transparency in my workflow, I initiated the session by uploading my completed closing document (Prince Williams - Closing Project Statements.docx) and entering the following exact prompt: 
+
+
+"Should this project be scaled or maintained?"
+
+After reviewing the AI's strategic evaluation, I used the following follow-up prompts to generate and refine this disclosure report for submission:
+
+
+"Make AI report for my professor so he knows why I used AI."
+
+"I am Prince Williams, and the class is TLIM 3355"
+
+"Make sure I included the specific prompt used"
+3. How AI Was Used
+* Document Synthesis & Risk Analysis: The AI cross-referenced the document's stated Shortfalls (deadline pressure across 15 use cases, IoT hardware dependencies, and gate/capacity bottlenecks) against the Recommendations (phased agile releases, early load testing, and hardware contingencies) to formulate a two-stage recommendation: stabilize first, then scale incrementally.
+* Disclosure Drafting: I used AI to structure and format this disclosure statement so that my prompt history and analytical process are clearly documented. 
+4. Human Oversight & Original Work
+* Primary Authorship: The underlying project documentation, system architecture (15 use cases, RACI matrix, 10-point Risk Register), and lessons learned were entirely my own original work.
+* Verification: I reviewed the AI's strategic recommendation against my project parameters to ensure all cited technical constraints—such as the 5,000-user load threshold, sub-2-second map refresh requirement, and optical QR scanner fallbacks—accurately reflected my source document. 
+
